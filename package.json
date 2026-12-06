@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@portfolio/config": "workspace:*",
-    "lighthouse": "13.6.0",
+    "lighthouse": "13.7.0",
     "prettier": "catalog:",
     "puppeteer-core": "25.16.0"
   }
