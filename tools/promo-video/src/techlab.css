@@ -1,0 +1,72 @@
+/**
+ * @file techlab.css
+ * Extra styles for the music-only Tech Lab video (TechLabDemo.tsx). Everything
+ * else (cards, badges, chips, pill dot) comes from video.css. There are no
+ * captions here, so the content may use the lower part of the canvas.
+ *
+ * Safe areas: top bar ≤ 150 px, content 180–1250 px, progress bar at the bottom.
+ */
+.tl-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  max-width: 900px;
+}
+
+.tl-lab {
+  position: absolute;
+  inset: 180px 72px 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 26px;
+}
+
+.tl-heading {
+  font-size: 72px;
+}
+
+.tl-row {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.tl-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.tl-shot {
+  height: 480px;
+}
+
+.tl-shot__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: 50% 50%;
+}
+
+.tl-text {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 34px;
+  line-height: 1.35;
+}
+
+.tl-chip {
+  font-size: 30px;
+}
+
+/* Intro and outro: centred on the canvas (no caption area to keep free). */
+.tl-center {
+  position: absolute;
+  inset: 180px 72px 100px;
+  height: auto;
+}

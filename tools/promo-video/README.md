@@ -27,6 +27,23 @@ Output in `out/` (git-ignored): `portfolio-demo-4x5.mp4`, `portfolio-demo.srt`, 
 | Timeline  | `scripts/lib/timeline.mjs`              | Scene frames, balanced 2-line captions, word cues (the demo screenshots change when "React / Angular / Vue" is spoken), SRT. Unit-tested.                                                                      |
 | Render    | `scripts/render.mjs`                    | Remotion with the **installed** browser (`chromeMode: chrome-for-testing`, no browser download); Remotion's bundled ffmpeg normalises loudness to −14 LUFS, writes AAC 48 kHz and strips descriptive metadata. |
 
+## Tech Lab video (music only)
+
+A second composition, `TechLabDemo`: **no narration and no captions**, 50 s at 1080×1350. A 4 s intro, one
+10 s scene per Tech Lab app (all four apps of `showcase.json`, equal time), and a 6 s "Let's connect" outro.
+Texts come from the Tech Lab registry (title, framework, description, stack); lengths from
+`src/techlab.json`.
+
+```bash
+pnpm --filter @portfolio/promo-video video:techlab    # capture → music:techlab → render:techlab
+pnpm --filter @portfolio/promo-video music:techlab    # code-generated track (120 BPM, scene changes on a downbeat)
+pnpm --filter @portfolio/promo-video render:techlab   # out/techlab-demo-4x5.mp4 + out/techlab-cover.png
+```
+
+The music (`scripts/music-techlab.mjs`) is synthesised entirely in code — oscillators and seeded noise, no
+samples or third-party recordings — so there is no copyright to clear. Pad and arpeggio in the intro, soft
+drums and bass during the four labs, resolving on C major in the outro.
+
 ## Rules
 
 - No personal data: no e-mail, phone, address, student ID, client or payment-provider names. Links shown are the
