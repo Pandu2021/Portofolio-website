@@ -102,15 +102,17 @@ const COURSE_PROJECT_STATUSES: readonly CourseProjectStatus[] = ['completed', 'i
  * while the certificate is not earned yet.
  */
 export const courseProjects: readonly CourseProject[] = courseProjectsRaw.map((project) => {
-  const { certificationId, program } = project;
-  if (certificationId !== null && !certifications.some((cert) => cert.id === certificationId)) {
-    throw new Error(
-      `[content] course project "${project.id}": unknown certificationId "${certificationId}"`,
-    );
+  const { certificationIds, program } = project;
+  for (const certificationId of certificationIds) {
+    if (!certifications.some((cert) => cert.id === certificationId)) {
+      throw new Error(
+        `[content] course project "${project.id}": unknown certificationId "${certificationId}"`,
+      );
+    }
   }
-  if ((certificationId === null) === (program === null)) {
+  if ((certificationIds.length === 0) === (program === null)) {
     throw new Error(
-      `[content] course project "${project.id}": set exactly one of certificationId or program`,
+      `[content] course project "${project.id}": set either certificationIds or program`,
     );
   }
   return {

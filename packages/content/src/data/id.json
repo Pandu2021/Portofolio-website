@@ -1,8 +1,8 @@
 {
   "locale": "id",
   "meta": {
-    "title": "Pandu Wicaksono — Full-Stack Developer (React, Angular, TypeScript)",
-    "description": "Full-stack developer dengan fokus front-end: React, Next.js, Angular dan TypeScript. Satu-satunya developer sebuah platform pemesanan e-commerce produksi. Bersertifikat Google, IBM, Microsoft dan Amazon.",
+    "title": "Pandu Wicaksono — Full-Stack & Mobile Developer (React, Angular, TypeScript)",
+    "description": "Full-stack developer dengan fokus front-end: React, Next.js, Angular dan TypeScript. Satu-satunya developer sebuah platform pemesanan e-commerce produksi. Bersertifikat Google, IBM, Meta, Microsoft dan Amazon.",
     "keywords": [
       "Full-Stack Developer",
       "Front-End Developer",
@@ -40,7 +40,7 @@
   "hero": {
     "eyebrow": "Terbuka untuk posisi Full Stack Developer & Software Engineering",
     "name": "Pandu Wicaksono",
-    "role": "Full-Stack Developer · E-commerce & Sistem Bisnis",
+    "role": "Full-Stack & Mobile Developer · E-commerce & Sistem Bisnis",
     "tagline": "Saya membangun aplikasi web yang cepat dan aman dengan React, Next.js, Angular, Vue dan TypeScript — didukung latar belakang keuangan yang menjaga fokus pada tujuan bisnis.",
     "availability": "Indonesia · Siap kerja remote",
     "ctaPrimary": "Lihat proyek",
@@ -50,7 +50,7 @@
     "title": "Tentang",
     "body": [
       "Full-stack developer bergelar Sarjana Ekonomi bidang Manajemen Keuangan. Saya merancang dan membangun, sebagai satu-satunya developer, platform pemesanan dan operasional untuk klien internasional di industri makanan dan minuman.",
-      "Saya peduli pada arsitektur yang rapi, aksesibilitas dan keamanan, serta bersertifikat Google, IBM, Microsoft dan Amazon di bidang full-stack development dan analisis data."
+      "Saya peduli pada arsitektur yang rapi, aksesibilitas dan keamanan, serta bersertifikat Google, IBM, Meta, Microsoft dan Amazon di bidang full-stack development, pengembangan Android dan iOS, serta analisis data."
     ],
     "languages": {
       "title": "Bahasa",
@@ -82,8 +82,8 @@
       "label": "file tes otomatis dengan CI/CD dan pemindaian keamanan"
     },
     {
-      "value": "10",
-      "label": "sertifikat profesional dari Google, IBM, Microsoft dan Amazon"
+      "value": "12",
+      "label": "sertifikat profesional dari Google, IBM, Meta, Microsoft dan Amazon"
     }
   ],
   "featuredProject": {
@@ -177,9 +177,13 @@
         "name": "Mobile",
         "items": [
           "Kotlin (Android)",
+          "Android Studio",
+          "Android Jetpack",
           "Swift",
           "SwiftUI",
           "SwiftData",
+          "Core Data",
+          "Xcode",
           "React Native",
           "AI on-device (Apple Foundation Models)"
         ]

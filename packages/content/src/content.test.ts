@@ -186,9 +186,10 @@ describe('course projects', () => {
   });
 
   it.each(courseProjects)('$id matches its certificate year and status', (project) => {
-    const cert = certifications.find((c) => c.id === project.certificationId);
-    if (cert) {
-      expect(cert.date.slice(0, 4)).toBe(project.year);
+    const certs = certifications.filter((c) => project.certificationIds.includes(c.id));
+    expect(certs).toHaveLength(project.certificationIds.length);
+    if (certs.length > 0) {
+      for (const cert of certs) expect(cert.date.slice(0, 4)).toBe(project.year);
       expect(project.status).toBe('completed');
     } else {
       // No certificate yet → the program must be named and marked in progress.
