@@ -60,7 +60,8 @@ allowBuilds:
 overrides:
   'minimatch@^10': 11.0.12 # affected: >= 7.0.0, < 11.0.1; and >= 11.0.0, <= 11.0.6
   'minimatch@^11': 11.0.12 # e.g. via glob 14 (lighthouse, js-beautify)
-  'glob@^13': 14.0.4 # affected: >= 9.0.0, <= 14.0.1
+  'glob@^13': 14.0.9 # affected: >= 9.0.0, <= 14.0.1; and <= 14.0.5 (ignore patterns)
+  'glob@^14': 14.0.9 # e.g. via lighthouse, js-beautify
   'cross-spawn@^7': 7.1.2 # affected: >= 7.0.0, < 7.1.1 (eslint, puppeteer, …)
   'ws@^8': 8.23.1 # affected: >= 8.0.0, < 8.23.0 (puppeteer-core, Remotion)
 
