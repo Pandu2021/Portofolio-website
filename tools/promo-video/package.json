@@ -10,6 +10,9 @@
     "music": "node scripts/music.mjs",
     "render": "node scripts/render.mjs",
     "video": "node scripts/capture.mjs && node scripts/voice.mjs && node scripts/music.mjs && node scripts/render.mjs",
+    "music:techlab": "node scripts/music-techlab.mjs",
+    "render:techlab": "node scripts/render-techlab.mjs",
+    "video:techlab": "node scripts/capture.mjs && node scripts/music-techlab.mjs && node scripts/render-techlab.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "node --test scripts/*.test.mjs"

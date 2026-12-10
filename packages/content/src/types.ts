@@ -217,9 +217,12 @@ export type CourseProjectStatus = 'completed' | 'in-progress';
 export interface CourseProject {
   id: string;
   title: Localized;
-  /** Id in certifications.json, or `null` while the program is unfinished. */
-  certificationId: string | null;
-  /** Program name, only when there is no certificate yet (`certificationId: null`). */
+  /**
+   * Ids in certifications.json — usually one; more when the same course belongs to
+   * several certificates. Empty while the program is unfinished.
+   */
+  certificationIds: string[];
+  /** Program name, only when there is no certificate yet (`certificationIds: []`). */
   program: string | null;
   /** Single course inside a multi-course certificate, if the project belongs to one. */
   course: string | null;

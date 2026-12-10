@@ -1,5 +1,25 @@
 [
   {
+    "id": "meta-ios-developer",
+    "name": "Meta iOS Developer",
+    "issuer": "Meta",
+    "date": "2026-12-09",
+    "verifyUrl": "https://coursera.org/verify/professional-cert/JG1QCMZJH6MJ",
+    "image": "certificates/meta-ios-developer.jpg",
+    "width": 1165,
+    "height": 928
+  },
+  {
+    "id": "meta-android-developer",
+    "name": "Meta Android Developer",
+    "issuer": "Meta",
+    "date": "2026-11-15",
+    "verifyUrl": "https://coursera.org/verify/professional-cert/07M16ACHA8L1",
+    "image": "certificates/meta-android-developer.jpg",
+    "width": 1165,
+    "height": 928
+  },
+  {
     "id": "google-data-analytics",
     "name": "Google Data Analytics",
     "issuer": "Google",

@@ -49,7 +49,7 @@ function useAppear(delay = 0): number {
 }
 
 /** Fade + rise in. */
-function Rise({
+export function Rise({
   delay = 0,
   children,
   className,
@@ -67,7 +67,7 @@ function Rise({
 }
 
 /** Fades the whole scene out during its last 9 frames (transitions ≤ 0.5 s). */
-function SceneFrame({
+export function SceneFrame({
   durationInFrames,
   children,
   dark = false,
@@ -127,7 +127,7 @@ function OpenPill() {
 }
 
 /** A screenshot in a soft card with a slow zoom (Ken Burns). */
-function Shot({
+export function Shot({
   src,
   durationInFrames,
   className = '',
@@ -398,7 +398,7 @@ const SCENES: Record<SceneId, (props: SceneProps) => ReactNode> = {
 
 /* ------------------------------------------------------- shared overlays */
 
-function Background() {
+export function Background() {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const drift = interpolate(frame, [0, durationInFrames], [0, 1]);
@@ -414,7 +414,7 @@ function Background() {
   );
 }
 
-function TopBar() {
+export function TopBar() {
   return (
     <div className="topbar">
       <span className="brand-mark brand-mark--small">PW</span>
@@ -442,7 +442,7 @@ function Captions({ scenes }: { scenes: SceneTiming[] }) {
   );
 }
 
-function Progress() {
+export function Progress() {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   return <div className="progress" style={{ transform: `scaleX(${frame / durationInFrames})` }} />;

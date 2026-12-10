@@ -228,8 +228,8 @@ export async function run({ browser, results, base }) {
     );
     results.check(facts.languages === 2, `${label} spoken languages listed`);
     results.check(
-      facts.courseCards === 8 && facts.courseTitles === 8 && facts.inProgress === 1,
-      `${label} 8 course projects (1 in progress)`,
+      facts.courseCards === 8 && facts.courseTitles === 8 && facts.inProgress === 0,
+      `${label} 8 course projects (none in progress)`,
       `cards=${facts.courseCards} h4=${facts.courseTitles} inProgress=${facts.inProgress}`,
     );
     results.check(
@@ -238,7 +238,7 @@ export async function run({ browser, results, base }) {
       `${facts.headerDownload} (${facts.headerDownloadName})`,
     );
     results.check(
-      facts.verifyLinks === 7 && facts.safeLinks,
+      facts.verifyLinks === 9 && facts.safeLinks,
       `${label} course projects link to certificate verification (new tab, noopener)`,
       `links=${facts.verifyLinks}`,
     );
