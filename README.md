@@ -1,6 +1,6 @@
 # Pandu Wicaksono — Portfolio
 
-**Full-Stack Developer · E-commerce & Business Systems** — front-end focus on React, Next.js, Angular and TypeScript.
+**Full-Stack & Mobile Developer · E-commerce & Business Systems** — front-end focus on React, Next.js, Angular and TypeScript.
 
 🌐 **Live:** <https://pandu2021.github.io/Portofolio-website/> (English) · [`/id/`](https://pandu2021.github.io/Portofolio-website/id/) (Bahasa Indonesia)
 

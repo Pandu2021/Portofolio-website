@@ -5,11 +5,11 @@
       "en": "Little Lemon (React Native app)",
       "id": "Little Lemon (aplikasi React Native)"
     },
-    "certificationId": null,
-    "program": "Meta React Native",
-    "course": null,
+    "certificationIds": ["meta-android-developer", "meta-ios-developer"],
+    "program": null,
+    "course": "React Native",
     "year": "2026",
-    "status": "in-progress",
+    "status": "completed",
     "summary": {
       "en": "Cross-platform mobile app with Stack, Tab and Drawer navigation, FlatList views, dynamic cart calculations and Jest unit tests.",
       "id": "Aplikasi mobile lintas platform dengan navigasi Stack, Tab dan Drawer, tampilan FlatList, perhitungan keranjang dinamis dan unit test Jest."
@@ -22,7 +22,7 @@
       "en": "Data Analytics Case Study",
       "id": "Studi Kasus Analisis Data"
     },
-    "certificationId": "google-data-analytics",
+    "certificationIds": ["google-data-analytics"],
     "program": null,
     "course": "Capstone",
     "year": "2026",
@@ -39,7 +39,7 @@
       "en": "SmartTravelJournal (iOS app)",
       "id": "SmartTravelJournal (aplikasi iOS)"
     },
-    "certificationId": "ibm-skillup-ios-apps-swift",
+    "certificationIds": ["ibm-skillup-ios-apps-swift"],
     "program": null,
     "course": null,
     "year": "2026",
@@ -56,7 +56,7 @@
       "en": "Full-Stack Developer Capstone",
       "id": "Capstone Full-Stack Developer"
     },
-    "certificationId": "microsoft-full-stack-developer",
+    "certificationIds": ["microsoft-full-stack-developer"],
     "program": null,
     "course": "Capstone",
     "year": "2026",
@@ -73,7 +73,7 @@
       "en": "Salifort Motors Project Lab",
       "id": "Salifort Motors Project Lab"
     },
-    "certificationId": "google-advanced-data-analytics",
+    "certificationIds": ["google-advanced-data-analytics"],
     "program": null,
     "course": "Capstone",
     "year": "2026",
@@ -90,7 +90,7 @@
       "en": "Java Desktop Application",
       "id": "Aplikasi Desktop Java"
     },
-    "certificationId": "amazon-junior-software-developer",
+    "certificationIds": ["amazon-junior-software-developer"],
     "program": null,
     "course": "Capstone",
     "year": "2025",
@@ -107,7 +107,7 @@
       "en": "Full Stack Application",
       "id": "Aplikasi Full Stack"
     },
-    "certificationId": "ibm-full-stack-software-developer",
+    "certificationIds": ["ibm-full-stack-software-developer"],
     "program": null,
     "course": "Capstone",
     "year": "2025",
@@ -124,7 +124,7 @@
       "en": "Business Intelligence Dashboard",
       "id": "Dasbor Business Intelligence"
     },
-    "certificationId": "google-business-intelligence",
+    "certificationIds": ["google-business-intelligence"],
     "program": null,
     "course": null,
     "year": "2025",

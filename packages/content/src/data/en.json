@@ -1,8 +1,8 @@
 {
   "locale": "en",
   "meta": {
-    "title": "Pandu Wicaksono — Full-Stack Developer (React, Angular, TypeScript)",
-    "description": "Full-stack developer with a front-end focus: React, Next.js, Angular and TypeScript. Sole developer of a production e-commerce ordering platform. Certified by Google, IBM, Microsoft and Amazon.",
+    "title": "Pandu Wicaksono — Full-Stack & Mobile Developer (React, Angular, TypeScript)",
+    "description": "Full-stack developer with a front-end focus: React, Next.js, Angular and TypeScript. Sole developer of a production e-commerce ordering platform. Certified by Google, IBM, Meta, Microsoft and Amazon.",
     "keywords": [
       "Full-Stack Developer",
       "Front-End Developer",
@@ -40,7 +40,7 @@
   "hero": {
     "eyebrow": "Open to Full Stack Developer & Software Engineering roles",
     "name": "Pandu Wicaksono",
-    "role": "Full-Stack Developer · E-commerce & Business Systems",
+    "role": "Full-Stack & Mobile Developer · E-commerce & Business Systems",
     "tagline": "I build fast, secure web apps with React, Next.js, Angular, Vue and TypeScript — backed by a finance background that keeps business goals in focus.",
     "availability": "Indonesia · Remote-ready",
     "ctaPrimary": "View projects",
@@ -50,7 +50,7 @@
     "title": "About",
     "body": [
       "Full-stack developer with a Bachelor of Economics in Financial Management. I designed and built, as the sole developer, a production ordering and operations platform for an international food and beverage client.",
-      "I care about clean architecture, accessibility and security, and I am certified by Google, IBM, Microsoft and Amazon in full-stack development and data analytics."
+      "I care about clean architecture, accessibility and security, and I am certified by Google, IBM, Meta, Microsoft and Amazon in full-stack development, Android and iOS development, and data analytics."
     ],
     "languages": {
       "title": "Languages",
@@ -82,8 +82,8 @@
       "label": "automated test files with CI/CD and security scanning"
     },
     {
-      "value": "10",
-      "label": "professional certificates from Google, IBM, Microsoft and Amazon"
+      "value": "12",
+      "label": "professional certificates from Google, IBM, Meta, Microsoft and Amazon"
     }
   ],
   "featuredProject": {
@@ -177,9 +177,13 @@
         "name": "Mobile",
         "items": [
           "Kotlin (Android)",
+          "Android Studio",
+          "Android Jetpack",
           "Swift",
           "SwiftUI",
           "SwiftData",
+          "Core Data",
+          "Xcode",
           "React Native",
           "On-device AI (Apple Foundation Models)"
         ]

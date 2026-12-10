@@ -22,8 +22,12 @@ export function CourseProjects({ content }: { content: SiteContent }) {
       </div>
       <ul className="course-grid" aria-labelledby="course-projects-title">
         {courseProjects.map((project) => {
-          const cert = certifications.find((c) => c.id === project.certificationId);
-          const source = cert?.name ?? project.program;
+          // In the project's own order (as on the CV), not the newest-first certificate order.
+          const certs = project.certificationIds.flatMap((id) =>
+            certifications.filter((c) => c.id === id),
+          );
+          const source = certs.length > 0 ? certs.map((c) => c.name).join(' & ') : project.program;
+          const verifiable = certs.filter((c) => c.verifyUrl);
           const title = project.title[locale];
           return (
             <li key={project.id} className="card card--spotlight course-card" data-reveal>
@@ -48,16 +52,24 @@ export function CourseProjects({ content }: { content: SiteContent }) {
                   ))}
                 </ul>
               )}
-              {cert?.verifyUrl && (
+              {verifiable.length > 0 && (
                 <div className="course-card__links">
-                  <ExternalLink
-                    href={cert.verifyUrl}
-                    newTabHint={ui.opensInNewTab}
-                    className="link-muted"
-                  >
-                    {ui.verify}
-                    <span className="sr-only">: {cert.name}</span>
-                  </ExternalLink>
+                  {verifiable.map((cert) => (
+                    <ExternalLink
+                      key={cert.id}
+                      href={cert.verifyUrl ?? ''}
+                      newTabHint={ui.opensInNewTab}
+                      className="link-muted"
+                    >
+                      {ui.verify}
+                      {/* Several certificates: the name is visible, otherwise only for screen readers. */}
+                      {verifiable.length > 1 ? (
+                        <>: {cert.name}</>
+                      ) : (
+                        <span className="sr-only">: {cert.name}</span>
+                      )}
+                    </ExternalLink>
+                  ))}
                 </div>
               )}
             </li>

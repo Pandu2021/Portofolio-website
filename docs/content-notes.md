@@ -10,7 +10,7 @@
 ## Identity
 
 - Name: Pandu Wicaksono
-- Headline: Full-Stack Developer | E-commerce & Business Systems (front-end focus on this site)
+- Headline: Full-Stack & Mobile Developer | E-commerce & Business Systems (front-end focus on this site)
 - Location: Indonesia (open to remote)
 - Links: LinkedIn `linkedin.com/in/pandu-wicaksono-2b8430335` only (no GitHub or Kaggle profile
   link on the site; "Source code" links point to this repository only)
@@ -39,6 +39,8 @@ Same level of detail as the public CV — nothing more is published, on purpose.
 
 | Certificate                              | Issuer                                  | Date       | Type              | ID           |
 | ---------------------------------------- | --------------------------------------- | ---------- | ----------------- | ------------ |
+| Meta iOS Developer                       | Meta                                    | 2026-12-09 | professional-cert | JG1QCMZJH6MJ |
+| Meta Android Developer                   | Meta                                    | 2026-11-15 | professional-cert | 07M16ACHA8L1 |
 | Google Data Analytics                    | Google                                  | 2026-11-04 | professional-cert | 5NTXDWDTS3GC |
 | Developing iOS Apps with Swift           | IBM & SkillUp                           | 2026-08-29 | specialization    | 42Y70WC1MYG1 |
 | Microsoft Full-Stack Developer           | Microsoft                               | 2026-08-19 | professional-cert | LETMGCJEDKZ5 |
@@ -52,8 +54,8 @@ Same level of detail as the public CV — nothing more is published, on purpose.
 | Capital Market School 2020 (participant) | Investor Club UKSW with IDX, KSEI, KPEI | 2020-07-21 | image only        | –            |
 
 Certificate images live in `apps/portfolio/public/certificates/<slug>.jpg`
-(trimmed, max 1600 px wide, progressive JPG q82, metadata stripped; ~130–170 KB each).
-Slugs: google-data-analytics, ibm-skillup-ios-apps-swift, microsoft-full-stack-developer,
+(trimmed, max 1600 px wide, progressive JPG q82, metadata stripped; ~110–170 KB each).
+Slugs: meta-ios-developer, meta-android-developer, google-data-analytics, ibm-skillup-ios-apps-swift, microsoft-full-stack-developer,
 google-advanced-data-analytics, amazon-junior-software-developer, ibm-full-stack-software-developer,
 google-cybersecurity, google-ux-design, google-digital-marketing-ecommerce,
 google-business-intelligence, capital-market-school-2020.
@@ -77,9 +79,11 @@ The capital-market certificate was rendered from the original PDF with the stude
 
 Eight hands-on projects from the certificate programs (CV section "Certification Projects"; Local Events
 Explorer is intentionally left out) live in
-`packages/content/src/data/course-projects.json`. Each one references its certificate by `certificationId`
-(name, issuer and verify link come from `certifications.json`); only the unfinished Meta React Native program
-has `certificationId: null`, a `program` name and `status: "in-progress"`. Links to the matching GitHub
+`packages/content/src/data/course-projects.json`. Each one references its certificate(s) by `certificationIds`
+(name, issuer and verify link come from `certifications.json`). Little Lemon belongs to the React Native course
+that is part of both Meta Android Developer and Meta iOS Developer, so it lists both (one Verify link each, as
+on the CV). A program that is not finished yet has `certificationIds: []`, a `program` name and
+`status: "in-progress"`. Links to the matching GitHub
 repositories (e.g. Salifort-Motors-project-lab-, FullStackBlazorIntegration) are **not** added until those
 repositories have been scanned with gitleaks.
 

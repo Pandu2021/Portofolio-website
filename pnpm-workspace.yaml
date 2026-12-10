@@ -17,17 +17,17 @@ catalog:
   '@fontsource-variable/jetbrains-mono': 5.3.0
   '@fontsource-variable/plus-jakarta-sans': 5.3.0
   '@types/node': 24.19.2
-  '@types/react': 19.3.0
+  '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
   eslint: 9.39.5
-  globals: 17.14.0
-  jsdom: 31.0.0
-  prettier: 3.9.10
+  globals: 17.15.0
+  jsdom: 31.0.1
+  prettier: 3.10.2
   react: 19.3.1
   react-dom: 19.3.1
   typescript: 6.0.3
-  typescript-eslint: 8.72.1
-  vitest: 5.1.0
+  typescript-eslint: 8.74.0
+  vitest: 5.1.2
   # Vue demo (apps/vue-invoice). eslint-plugin-vue stays on 10.12.0 until
   # 10.12.1 is older than minimumReleaseAge.
   '@vitejs/plugin-vue': 6.0.10
@@ -54,12 +54,15 @@ allowBuilds:
   unrs-resolver: false
 
 # Security fixes for transitive dependencies whose parents still ask for an
-# affected range (Dependabot alerts GHSA-g3hv-75wg-m249 and GHSA-3g3m-2fjr-6pw4).
-# Both targets are already in the lockfile through other packages. Remove an
-# entry once every parent requires the fixed version itself.
+# affected range (Dependabot alerts GHSA-g3hv-75wg-m249, GHSA-3g3m-2fjr-6pw4;
+# `pnpm audit` advisories for cross-spawn, ws and minimatch, Dec 2026).
+# Remove an entry once every parent requires the fixed version itself.
 overrides:
-  'minimatch@^10': 11.0.5 # affected: >= 7.0.0, < 11.0.1
+  'minimatch@^10': 11.0.12 # affected: >= 7.0.0, < 11.0.1; and >= 11.0.0, <= 11.0.6
+  'minimatch@^11': 11.0.12 # e.g. via glob 14 (lighthouse, js-beautify)
   'glob@^13': 14.0.4 # affected: >= 9.0.0, <= 14.0.1
+  'cross-spawn@^7': 7.1.2 # affected: >= 7.0.0, < 7.1.1 (eslint, puppeteer, …)
+  'ws@^8': 8.23.1 # affected: >= 8.0.0, < 8.23.0 (puppeteer-core, Remotion)
 
 # Supply-chain hardening: ignore package versions published less than 24 h ago
 # (most malicious releases are detected and pulled within hours).
