@@ -20,13 +20,13 @@ catalog:
   '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
   eslint: 9.39.5
-  globals: 17.14.0
+  globals: 17.15.0
   jsdom: 31.0.1
-  prettier: 3.9.10
+  prettier: 3.10.2
   react: 19.3.1
   react-dom: 19.3.1
   typescript: 6.0.3
-  typescript-eslint: 8.72.1
+  typescript-eslint: 8.74.0
   vitest: 5.1.2
   # Vue demo (apps/vue-invoice). eslint-plugin-vue stays on 10.12.0 until
   # 10.12.1 is older than minimumReleaseAge.
