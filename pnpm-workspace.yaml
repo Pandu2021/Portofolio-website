@@ -36,7 +36,7 @@ catalog:
   eslint-plugin-vue: 10.13.0
   pinia: 4.1.0
   vue: 3.5.47
-  vue-router: 5.6.1
+  vue-router: 5.7.0
   vue-tsc: 3.4.1
   # Promo video (tools/promo-video), rendered locally only.
   '@remotion/bundler': 4.0.549
