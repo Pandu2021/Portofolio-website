@@ -34,10 +34,10 @@ catalog:
   '@vue/devtools-api': 8.2.1
   '@vue/test-utils': 2.6.0
   eslint-plugin-vue: 10.13.0
-  pinia: 4.1.0
+  pinia: 4.1.1
   vue: 3.5.47
-  vue-router: 5.6.1
-  vue-tsc: 3.4.1
+  vue-router: 5.7.5
+  vue-tsc: 3.4.3
   # Promo video (tools/promo-video), rendered locally only.
   '@remotion/bundler': 4.0.549
   '@remotion/renderer': 4.0.549
